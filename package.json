@@ -1,0 +1,12 @@
+{
+  "name": "playwright-petstore-user",
+  "version": "1.0.0",
+  "description": "Testes de API da entidade User da PetStore com Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}
